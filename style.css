@@ -1,0 +1,81 @@
+/* Nanomid Player guide — botanical glasshouse theme
+   Deep bottle green, glass mint, brass and warm cream.
+   Arched panels echo glasshouse windows; distinct from all previous pages. */
+:root{
+  --bottle:#123c2b;
+  --bottle-deep:#0b2a1e;
+  --glass:#dcefe2;
+  --glass-soft:#eef6ef;
+  --brass:#b8862f;
+  --brass-bright:#d9a441;
+  --cream:#fbf7ec;
+  --ink:#1d2b23;
+  --muted:#52665a;
+  --line:#c9ddcd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:#14663f}
+a:hover{color:var(--brass)}
+.site-header{background:var(--bottle-deep);border-bottom:4px solid var(--brass);position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{font-family:Verdana,Geneva,sans-serif;font-weight:700;letter-spacing:.14em;color:#fff;text-decoration:none;font-size:1.15rem}
+.brand span{color:var(--brass-bright)}
+.top-nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-family:Verdana,Geneva,sans-serif;font-size:.86rem}
+.top-nav a{color:var(--glass);text-decoration:none}
+.top-nav a:hover{color:#fff}
+.top-nav .nav-cta{background:var(--brass);color:#fff;padding:8px 16px;border-radius:999px 999px 4px 4px;font-weight:700}
+.top-nav .nav-cta:hover{background:var(--brass-bright)}
+.hero{background:linear-gradient(160deg,var(--bottle) 0%,var(--bottle-deep) 78%);color:#f4f8f1;padding:58px 0 64px;border-bottom:6px double var(--brass)}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:center}
+.kicker{font-family:Verdana,Geneva,sans-serif;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-bright);margin:0 0 14px}
+h1{font-size:2.35rem;line-height:1.18;margin:0 0 18px;font-weight:700}
+.lede{font-size:1.14rem;color:var(--glass);margin:0 0 26px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.btn{font-family:Verdana,Geneva,sans-serif;font-size:.9rem;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:999px 999px 6px 6px}
+.btn-primary{background:var(--brass);color:#fff}
+.btn-primary:hover{background:var(--brass-bright);color:#fff}
+.btn-ghost{border:2px solid var(--glass);color:var(--glass)}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+.hero-note{color:var(--glass);font-size:.95rem;margin:0}
+.hero-note a{color:var(--brass-bright)}
+.arch-card{background:rgba(220,239,226,.08);border:2px solid var(--brass);border-radius:170px 170px 14px 14px;padding:44px 30px 30px;text-align:left}
+.arch-head{font-family:Verdana,Geneva,sans-serif;font-size:.72rem;letter-spacing:.24em;color:var(--brass-bright);text-align:center;margin:0 0 20px}
+.arch-card p{margin:0 0 14px;color:#f4f8f1}
+.step-no{display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;border-radius:50% 50% 4px 4px;background:var(--brass);color:#fff;font-family:Verdana,Geneva,sans-serif;font-size:.8rem;font-weight:700;margin-right:10px}
+.arch-foot{text-align:center;color:var(--glass);font-style:italic;margin-top:20px}
+.layout{padding-top:44px;padding-bottom:20px}
+article section{margin-bottom:40px}
+h2{font-size:1.55rem;color:var(--bottle);border-bottom:2px solid var(--line);padding-bottom:8px;margin:0 0 16px}
+h2::before{content:"❦ ";color:var(--brass)}
+h3{font-size:1.12rem;color:var(--bottle-deep);margin:22px 0 8px}
+p{margin:0 0 15px}
+.steps{padding-left:22px}
+.steps li{margin-bottom:14px}
+.table-wrap{overflow-x:auto;margin:20px 0;border:2px solid var(--bottle);border-radius:18px 18px 6px 6px}
+table{border-collapse:collapse;width:100%;font-size:.94rem;background:#fff}
+thead th{background:var(--bottle);color:#fff;font-family:Verdana,Geneva,sans-serif;font-size:.8rem;letter-spacing:.06em;text-align:left;padding:12px 14px}
+tbody td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--glass-soft)}
+.verdict{background:var(--glass-soft);border:2px solid var(--bottle);border-radius:90px 90px 14px 14px;padding:38px 40px 28px}
+.verdict h2{border-bottom:none;text-align:center}
+.disclaimer{font-size:.88rem;color:var(--muted);font-style:italic}
+.explore{background:var(--bottle-deep);color:var(--glass);padding:48px 0 34px;margin-top:30px;border-top:6px double var(--brass)}
+.explore h2{color:#fff;border-bottom:1px solid rgba(220,239,226,.3)}
+.explore h2::before{content:""}
+.explore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px}
+.explore-group h3{color:var(--brass-bright);font-family:Verdana,Geneva,sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+.explore-group ul{list-style:none;margin:0;padding:0}
+.explore-group li{margin-bottom:8px;font-size:.92rem}
+.explore-group a{color:var(--glass);text-decoration:none}
+.explore-group a:hover{color:#fff;text-decoration:underline}
+.footer-note{margin-top:34px;font-size:.86rem;color:#a9c4b2;border-top:1px solid rgba(220,239,226,.25);padding-top:16px}
+.footer-note a{color:var(--brass-bright)}
+@media(max-width:760px){
+  .hero-grid{grid-template-columns:1fr}
+  h1{font-size:1.85rem}
+  .verdict{padding:30px 22px 22px;border-radius:50px 50px 14px 14px}
+  .arch-card{max-width:420px;margin:0 auto;width:100%}
+}
